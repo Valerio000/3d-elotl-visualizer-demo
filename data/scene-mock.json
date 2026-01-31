@@ -1,0 +1,67 @@
+[
+  {
+    "id": "axolotl-0001",
+    "text_indigenous": "Auh in ye yuhqui in on tlenamacac niman ye ic teixpan on motlalia ce tlacatl itech mocaua.",
+    "text_spanish": "Y así, cuando hizo su ofrenda de fuego, se sienta delante de los demás y una persona se queda junto a él.",
+    "language": "nahuatl",
+    "dialect": "nci",
+    "source": "Axolotl / Vida económica de Tenochtitlan",
+    "position": {
+      "x": -0.92,
+      "y": 0.39,
+      "z": -0.71
+    }
+  },
+  {
+    "id": "axolotl-0002",
+    "text_indigenous": "¿In chalchihuitl, teocuitlatl, mach ah ca on yaz?",
+    "text_spanish": "¿Si es jade, si es oro, acaso no tendrá que ir allá?",
+    "language": "nahuatl",
+    "dialect": "nci",
+    "source": "Axolotl / Trece Poetas del Mundo Azteca",
+    "position": {
+      "x": -0.18,
+      "y": 0.08,
+      "z": 0.72
+    }
+  },
+  {
+    "id": "axolotl-0003",
+    "text_indigenous": "entonses yoya imono onkán yokinsakwiliton arieros para kinkištili.",
+    "text_spanish": "Entonces se fue el mono luego ya los fue a atajar a los arrieros para quitarles.",
+    "language": "nahuatl",
+    "dialect": "nhn",
+    "source": "Axolotl / El nahuatl de Tetzcoco en la actualidad",
+    "position": {
+      "x": -0.46,
+      "y": -0.02,
+      "z": -0.84
+    }
+  },
+  {
+    "id": "axolotl-0004",
+    "text_indigenous": "Milnacaztzin huey tlatlaymetl catca Panohuayan chane, ynin oquichiuhtia ce ypiltzin ytoca Ycnoyxtzin.",
+    "text_spanish": "Milnacaztzin, hombre muy rico de Panohuayan, tenía un hijo llamado Icnoixtzin.",
+    "language": "nahuatl",
+    "dialect": "unknown",
+    "source": "Axolotl / Sexta Relación  (Libro las ocho relaciones)",
+    "position": {
+      "x": 0.78,
+      "y": -0.2,
+      "z": 0.18
+    }
+  },
+  {
+    "id": "axolotl-0005",
+    "text_indigenous": "Ne tokone ya ma mokauati",
+    "text_spanish": "Nuestro hijo, que se vaya a quedar",
+    "language": "nahuatl",
+    "dialect": "nhw",
+    "source": "Axolotl / Lo que relatan de antes (cuentos tének y nahuas de la huasteca)",
+    "position": {
+      "x": -0.3,
+      "y": -0.14,
+      "z": -0.09
+    }
+  }
+]
